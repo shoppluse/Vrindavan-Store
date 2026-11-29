@@ -132,5 +132,57 @@
     "images": [
       "images/Tulsi Mala with Shree Radhee Pendent.png"
     ]
-  }
+  },
+{
+  "id": 11,
+  "name": "Bhagavad Gita As It Is",
+  "category": "Books",
+  "subtitle": "The Original Teachings of Lord Krishna",
+  "description": "Discover the timeless wisdom of Lord Sri Krishna through His divine conversation with Arjuna. Bhagavad-gita As It Is, presented by His Divine Grace A.C. Bhaktivedanta Swami Srila Prabhupada, reveals the eternal nature of the soul, the purpose of human life, the science of devotion, and the path of surrender to the Supreme Personality of Godhead. A spiritual guide to understanding life's true purpose and developing pure love for Krishna.",
+  "price": 300,
+  "tag": "New",
+  "image": "images/bgasitis.png",
+  "images": [
+    "images/bgasitis.png"
+  ]
+},
+  {
+  "id": 12,
+  "name": "Krishna, The Supreme Personality of Godhead",
+  "category": "Books",
+  "subtitle": "The Complete Science of Lord Krishna's Divine Pastimes",
+  "description": "Immerse yourself in the transcendental pastimes, divine qualities, and extraordinary activities of Lord Sri Krishna. Written by His Divine Grace A.C. Bhaktivedanta Swami Srila Prabhupada, this book brings to life Krishna's appearance, childhood adventures in Vrindavan, enchanting pastimes with His devotees, and His supreme position as the Personality of Godhead. Discover the beauty of Krishna's eternal spiritual world and deepen your love and devotion towards Him.",
+  "price": 300,
+  "tag": "New",
+  "image": "images/krishna.png",
+  "images": [
+    "images/krishna.png"
+  ]
+},
+  {
+  "id": 13,
+  "name": "On the Way to Krishna",
+  "category": "Books",
+  "subtitle": "A Journey Towards Krishna Consciousness",
+  "description": "A simple and inspiring introduction to Krishna consciousness by His Divine Grace A.C. Bhaktivedanta Swami Srila Prabhupada. This book explains the true purpose of human life, the eternal nature of the soul, the importance of spiritual knowledge, and the path of devotional service to Lord Krishna. An ideal guide for anyone beginning their spiritual journey. Available in multiple languages.",
+  "price": 40,
+  "tag": "New",
+  "image": "images/on-the-way-to-krishna.png",
+  "images": [
+    "images/on-the-way-to-krishna.png"
+  ]
+},
+  {
+  "id": 14,
+  "name": "Elevation to Krishna Consciousness",
+  "category": "Books",
+  "subtitle": "The Path to Spiritual Enlightenment and Krishna Consciousness",
+  "description": "Discover the journey of spiritual awakening through the teachings of His Divine Grace A.C. Bhaktivedanta Swami Srila Prabhupada. This book explores the science of self-realization, the difference between material and spiritual life, the eternal nature of the soul, and the process of developing pure devotion to Lord Krishna. An inspiring guide to rising above material consciousness and understanding life's ultimate purpose. Available in multiple languages.",
+  "price": 40,
+  "tag": "New",
+  "image": "images/elevation-to-krishna-consciousness.png",
+  "images": [
+    "images/elevation-to-krishna-consciousness.png"
+  ]
+}
 ]
