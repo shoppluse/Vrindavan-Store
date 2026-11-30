@@ -120,6 +120,15 @@ header {
   color: var(--text-primary);
 }
 
+.header-logo-img {
+  height: 54px;
+  width: auto;
+  max-width: 210px;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+  display: block;
+}
+
 .brand-dedication {
   font-family: var(--font-serif);
   font-style: italic;
@@ -1373,6 +1382,11 @@ footer {
 @media (max-width: 540px) {
   .brand-logo {
     font-size: 24px;
+  }
+
+  .header-logo-img {
+    height: 44px;
+    max-width: 165px;
   }
 
   .brand-dedication {
