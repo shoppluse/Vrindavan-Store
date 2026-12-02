@@ -275,5 +275,70 @@
   "images": [
     "images/hare-krishna-challenges.png"
   ]
+},
+  {
+  "id": 22,
+  "name": "The Nectar of Instruction",
+  "category": "Books",
+  "subtitle": "The Essential Guide to Devotional Life",
+  "description": "Discover the essential principles of devotional service through the profound teachings of Srila Rupa Goswami, presented by His Divine Grace A.C. Bhaktivedanta Swami Srila Prabhupada. This timeless spiritual guide explains the importance of controlling the mind and senses, avoiding unfavorable associations, following the instructions of spiritual authorities, and developing pure love for Lord Krishna. An invaluable handbook for anyone seeking to advance on the path of Krishna consciousness. Available in multiple languages. Prices may vary depending on the language edition.",
+  "price": 50,
+  "tag": "New",
+  "image": "images/nectar-of-instruction.png",
+  "images": [
+    "images/nectar-of-instruction.png"
+  ]
+},
+  {
+  "id": 23,
+  "name": "Easy Journey to Other Planets",
+  "category": "Books",
+  "subtitle": "Exploring the Journey Beyond the Material Universe",
+  "description": "Discover the fascinating Vedic understanding of the universe, higher planetary systems, and life beyond Earth through the teachings of His Divine Grace A.C. Bhaktivedanta Swami Srila Prabhupada. This book explores the limitations of modern material advancement, the nature of different planetary systems, and the ultimate destination of the soul in the spiritual world. Learn about the higher purpose of human life and the path to attaining the eternal spiritual abode of Lord Krishna. Available in multiple languages. Prices may vary depending on the language edition.",
+  "price": 45,
+  "tag": "New",
+  "image": "images/easy-journey-to-other-planets.png",
+  "images": [
+    "images/easy-journey-to-other-planets.png"
+  ]
+},
+  {
+  "id": 24,
+  "name": "Civilization and Transcendence",
+  "category": "Books",
+  "subtitle": "Beyond Material Progress Towards Spiritual Perfection",
+  "description": "Explore the difference between material civilization and true spiritual advancement through the teachings of His Divine Grace A.C. Bhaktivedanta Swami Srila Prabhupada. This book examines the purpose of human civilization, the limitations of material development, the importance of spiritual knowledge, and the path towards a life centered on God consciousness. Discover how genuine progress comes through understanding the soul and developing our eternal relationship with Lord Krishna. Available in multiple languages. Prices may vary depending on the language edition.",
+  "price": 35,
+  "tag": "New",
+  "image": "images/civilization-and-transcendence.png",
+  "images": [
+    "images/civilization-and-transcendence.png"
+  ]
+},
+  {
+  "id": 25,
+  "name": "Chant and Be Happy",
+  "category": "Books",
+  "subtitle": "Discover the Joy of Krishna Consciousness",
+  "description": "Discover the happiness and spiritual fulfillment that come from chanting the Hare Krishna Maha-mantra. Through illuminating conversations and teachings of His Divine Grace A.C. Bhaktivedanta Swami Srila Prabhupada, this book introduces the science of mantra meditation, the importance of the holy names, and the path of Krishna consciousness. Learn how chanting Hare Krishna can transform your life and awaken your eternal love for Lord Krishna. Available in multiple languages. Prices may vary depending on the language edition.",
+  "price": 50,
+  "tag": "New",
+  "image": "images/chant-and-be-happy.png",
+  "images": [
+    "images/chant-and-be-happy.png"
+  ]
+},
+  {
+  "id": 26,
+  "name": "Krishna: The Reservoir of Pleasure",
+  "category": "Books",
+  "subtitle": "Discover the Unlimited Joy of Loving Krishna",
+  "description": "Discover the unlimited spiritual happiness found in Lord Sri Krishna, the Supreme Reservoir of All Pleasure. Through the teachings of His Divine Grace A.C. Bhaktivedanta Swami Srila Prabhupada, this book introduces the nature of Krishna, the eternal relationship between the soul and the Supreme Lord, and the transcendental bliss of devotional service. Learn how reconnecting with Krishna through the process of bhakti-yoga brings lasting happiness and spiritual fulfillment. Available in multiple languages. Prices may vary depending on the language edition.",
+  "price": 25,
+  "tag": "New",
+  "image": "images/krishna-reservoir-of-pleasure.png",
+  "images": [
+    "images/krishna-reservoir-of-pleasure.png"
+  ]
 }
 ]
