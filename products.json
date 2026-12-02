@@ -340,5 +340,18 @@
   "images": [
     "images/krishna-reservoir-of-pleasure.png"
   ]
+},
+  {
+  "id": 27,
+  "name": "Small Japa Counter",
+  "category": "Beads",
+  "subtitle": "A Simple Companion for Your Daily Japa Meditation",
+  "description": "A compact and easy-to-use digital japa counter designed to help you keep track of your daily chanting. Convenient to carry and simple to operate, it helps devotees count their Hare Krishna Maha-mantra rounds or individual mantra repetitions while maintaining focus on the holy names of Lord Krishna. Available in multiple languages. Prices may vary depending on the language edition.",
+  "price": 35,
+  "tag": "New",
+  "image": "images/small-japa-counter.png",
+  "images": [
+    "images/small-japa-counter.png"
+  ]
 }
 ]
