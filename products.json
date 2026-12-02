@@ -184,5 +184,96 @@
   "images": [
     "images/elevation-to-krishna-consciousness.png"
   ]
+},
+  {
+  "id": 15,
+  "name": "Dharma",
+  "category": "Books",
+  "subtitle": "Understanding the True Principles of Righteous Living",
+  "description": "Explore the timeless principles of dharma through the teachings of His Divine Grace A.C. Bhaktivedanta Swami Srila Prabhupada. Discover the true meaning of righteousness, moral duties, spiritual values, and the importance of living according to divine principles. A thought-provoking guide to understanding the relationship between dharma, the soul, and the Supreme Personality of Godhead. Available in multiple languages. Prices may vary depending on the language edition.",
+  "price": 55,
+  "tag": "New",
+  "image": "images/dharma.png",
+  "images": [
+    "images/dharma.png"
+  ]
+},
+  {
+  "id": 16,
+  "name": "Raja Vidya",
+  "category": "Books",
+  "subtitle": "The King of Knowledge",
+  "description": "Discover the highest and most confidential spiritual knowledge through the teachings of His Divine Grace A.C. Bhaktivedanta Swami Srila Prabhupada. Based on the timeless wisdom of Bhagavad-gita, this book reveals the science of self-realization, the eternal nature of the soul, the Supreme Personality of Godhead, and the path of pure devotional service. Understand the ultimate goal of life and the highest perfection of spiritual knowledge. Available in multiple languages. Prices may vary depending on the language edition.",
+  "price": 50,
+  "tag": "New",
+  "image": "images/raja-vidya.png",
+  "images": [
+    "images/raja-vidya.png"
+  ]
+},
+  {
+  "id": 17,
+  "name": "Beyond Birth and Death",
+  "category": "Books",
+  "subtitle": "Discover Your Eternal Spiritual Identity",
+  "description": "Explore the eternal nature of the soul and discover what lies beyond birth and death through the teachings of His Divine Grace A.C. Bhaktivedanta Swami Srila Prabhupada. This book explains the difference between the temporary material body and the eternal soul, the process of reincarnation, the spiritual world, and the ultimate destination of human life. A profound introduction to understanding our eternal relationship with Lord Krishna. Available in multiple languages. Prices may vary depending on the language edition.",
+  "price": 45,
+  "tag": "New",
+  "image": "images/beyond-birth-and-death.png",
+  "images": [
+    "images/beyond-birth-and-death.png"
+  ]
+},
+  {
+  "id": 18,
+  "name": "Second Chance",
+  "category": "Books",
+  "subtitle": "The Story of a Near-Death Experience",
+  "description": "Discover the deeper meaning of life, death, and spiritual awakening through the teachings of His Divine Grace A.C. Bhaktivedanta Swami Srila Prabhupada. Second Chance explores the journey of the soul beyond the temporary material body and encourages readers to use this valuable human life for spiritual advancement and developing devotion to Lord Krishna. An inspiring book about life's second chance for spiritual perfection. Available in multiple languages. Prices may vary depending on the language edition.",
+  "price": 70,
+  "tag": "New",
+  "image": "images/second-chance.png",
+  "images": [
+    "images/second-chance.png"
+  ]
+},
+  {
+  "id": 19,
+  "name": "The Science of Self-Realization",
+  "category": "Books",
+  "subtitle": "Understanding the Self, God and the Purpose of Life",
+  "description": "Explore the profound science of self-realization through the timeless teachings of His Divine Grace A.C. Bhaktivedanta Swami Srila Prabhupada. This book presents enlightening conversations, practical spiritual wisdom, and answers to life's deepest questions about the soul, God, karma, consciousness, and the purpose of human existence. Discover the path of Krishna consciousness and understand our eternal relationship with the Supreme Personality of Godhead. Available in multiple languages. Prices may vary depending on the language edition.",
+  "price": 180,
+  "tag": "New",
+  "image": "images/science-of-self-realization.png",
+  "images": [
+    "images/science-of-self-realization.png"
+  ]
+},
+  {
+  "id": 20,
+  "name": "Prabhupada: The Messenger of Godhead",
+  "category": "Books",
+  "subtitle": "The Extraordinary Journey of a Pure Devotee",
+  "description": "Discover the inspiring life, mission, and spiritual journey of His Divine Grace A.C. Bhaktivedanta Swami Srila Prabhupada, who carried Lord Krishna's message across the world. Explore his dedication, compassion, struggles, and extraordinary achievements in spreading Krishna consciousness and the teachings of Lord Sri Chaitanya Mahaprabhu. An inspiring account of the life and mission of the founder-acharya of ISKCON. Available in multiple languages. Prices may vary depending on the language edition.",
+  "price": 200,
+  "tag": "New",
+  "image": "images/prabhupada-messenger-of-godhead.png",
+  "images": [
+    "images/prabhupada-messenger-of-godhead.png"
+  ]
+},
+  {
+  "id": 21,
+  "name": "Hare Krishna Challenges",
+  "category": "Books",
+  "subtitle": "Practical Ways to Deepen Your Krishna Consciousness",
+  "description": "Explore practical challenges and inspiring activities that encourage the development of Krishna consciousness in everyday life. This book inspires readers to strengthen their spiritual practices, cultivate devotional qualities, follow the teachings of Lord Sri Krishna, and deepen their relationship with the Supreme Personality of Godhead. An engaging guide to making spiritual life more meaningful through daily practice. Available in multiple languages. Prices may vary depending on the language edition.",
+  "price": 50,
+  "tag": "New",
+  "image": "images/hare-krishna-challenges.png",
+  "images": [
+    "images/hare-krishna-challenges.png"
+  ]
 }
 ]
